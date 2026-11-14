@@ -55,6 +55,15 @@
         -webkit-font-smoothing: antialiased;
       }
       .wrap { max-width: 880px; margin: 0 auto; padding: 0 18px 64px; }
+
+      /* ---------- Repo banner ---------- */
+      .repo-banner { background: var(--surface); border-bottom: 1px solid var(--line); }
+      .repo-banner a {
+        display: block; max-width: 880px; margin: 0 auto; padding: 10px 18px;
+        font-size: .9rem; color: var(--ink-soft); text-decoration: none; text-align: center;
+      }
+      .repo-banner a:hover { color: var(--accent-ink); }
+      .repo-banner strong { color: var(--accent-ink); font-weight: 600; }
       h1, h2, h3 { font-family: "Fraunces", Georgia, serif; font-weight: 500; line-height: 1.15; margin: 0; }
       .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
       a { color: var(--accent-ink); }
@@ -217,6 +226,7 @@
     </style>
   </head>
   <body>
+    <div class="repo-banner"><a href="https://github.com/benczb/sourdough-timer" target="_blank" rel="noopener">View the code for this tracker on <strong>GitHub ↗</strong></a></div>
     <main class="wrap">
       <!-- Hero -->
       <section class="hero">

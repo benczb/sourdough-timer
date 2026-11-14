@@ -1,5 +1,7 @@
 # Sourdough Timer
 
+![Sourdough Tracker dashboard](assets/sourdough-dashboard.png)
+
 A 24-hour sourdough tracker based on the Preppy Kitchen recipe: 310g warm
 filtered water, 120g active starter, 500g bread flour, 16g fine sea salt.
 
@@ -9,6 +11,11 @@ standby clock at the top shows every step time for a chosen start time, so
 you know when you need to be home. Start at 7am, bake at 7am the next day.
 
 Live at https://sourdough.courseoss.com
+
+## Demo
+
+61-second demo video: [assets/sourdough-demo.mp4](assets/sourdough-demo.mp4).
+Also on the blog: https://procss.online/blog/muse-sourdough-planner/
 
 ## Deploy
 
