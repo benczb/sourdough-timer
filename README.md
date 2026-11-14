@@ -17,6 +17,15 @@ Live at https://sourdough.courseoss.com
 61-second demo video: [assets/sourdough-demo.mp4](assets/sourdough-demo.mp4).
 Also on the blog: https://procss.online/blog/muse-sourdough-planner/
 
+## Make your own
+
+Want a tracker like this for your own recipe? The build prompt is in
+[Muse_Sourdough_Tracker_Setup.md](Muse_Sourdough_Tracker_Setup.md) — attach
+it to a new Muse chat and paste the starter prompt from the bottom of the
+live page (https://sourdough.courseoss.com/#try-it). Muse asks your start
+time and whether to keep the Preppy Kitchen recipe or use yours, then builds
+the same 13-step, 24-hour tracker.
+
 ## Deploy
 
 Cloudflare Worker with static assets (Wrangler).
