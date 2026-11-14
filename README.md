@@ -1,0 +1,29 @@
+# Sourdough Timer
+
+A 24-hour sourdough tracker based on the Preppy Kitchen recipe: 310g warm
+filtered water, 120g active starter, 500g bread flour, 16g fine sea salt.
+
+One timer per step, with expandable instructions. Mark a step done and the
+next timer starts automatically. Four separate stretch-and-fold steps. A
+standby clock at the top shows every step time for a chosen start time, so
+you know when you need to be home. Start at 7am, bake at 7am the next day.
+
+Live at https://sourdough.courseoss.com
+
+## Deploy
+
+Cloudflare Worker with static assets (Wrangler).
+
+```sh
+npx wrangler deploy
+```
+
+Pushing to `main` deploys via the Cloudflare Workers GitHub integration.
+
+## Local preview
+
+Open `index.html` in a browser, or serve the folder:
+
+```sh
+npx wrangler dev
+```
